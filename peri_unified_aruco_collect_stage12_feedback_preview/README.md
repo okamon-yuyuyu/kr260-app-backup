@@ -39,6 +39,11 @@ cd peri_unified_aruco_collect_stage11
 make clean && make
 make test
 sudo ./peri_collect --name P1_trial01 --camera 0 --settle-ms 50 --flush-frames 2 --flush-sleep-ms 0
+
+sudo ./peri_collect --name 1_expert_Point2_7 --camera 0 --settle-ms 50 --flush-frames 2 --flush-sleep-ms 0
+sudo ./peri_collect --name 2_algorithm_Point2_7 --camera 0 --settle-ms 50 --flush-frames 2 --flush-sleep-ms 0
+sudo ./peri_collect --name 3_command_Point2_7 --camera 0 --settle-ms 50 --flush-frames 2 --flush-sleep-ms 0
+
 ```
 
 起動フローと操作方法はStage10と同じ。AXI/PWM選択→パラメータ変更(y/n)→電圧入力→リアルタイムのエンコーダ調整画面で`y`→開始。

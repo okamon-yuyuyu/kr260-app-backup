@@ -50,6 +50,14 @@ sudo ./peri_unified_predict_classification_torchscript \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 1_expert_image_class_Point1_01 \
   --max-steps 100
+
+sudo ./peri_unified_predict_classification_torchscript \
+  --model models/P2_expert_image_classification.pt \
+  --config models/P2_expert_image_classification.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 1_expert_image_class_Point2_01 \
+  --max-steps 100
+
 ```
 
 ```bash
@@ -60,6 +68,13 @@ sudo ./peri_unified_predict_classification_torchscript \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 2_algorithm_image_class_Point1_01 \
   --max-steps 100
+
+sudo ./peri_unified_predict_classification_torchscript \
+  --model models/P2_algorithm_image_classification.pt \
+  --config models/P2_algorithm_image_classification.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 2_algorithm_image_class_Point2_01 \
+  --max-steps 100  
 ```
 
 ```bash
@@ -69,6 +84,13 @@ sudo ./peri_unified_predict_classification_torchscript \
   --config models/P1_command_image_classification.yaml \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 3_command_image_class_Point1_01 \
+  --max-steps 100
+
+sudo ./peri_unified_predict_classification_torchscript \
+  --model models/P2_command_image_classification.pt \
+  --config models/P2_command_image_classification.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 3_command_image_class_Point2_01 \
   --max-steps 100
 ```
 

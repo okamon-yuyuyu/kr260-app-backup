@@ -105,6 +105,13 @@ sudo ./peri_unified_predict_regression_torchscript \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 1_expert_image_reg_Point1_01 \
   --max-steps 100
+
+sudo ./peri_unified_predict_regression_torchscript \
+  --model models/P2_expert_image_regression.pt \
+  --config models/P2_expert_image_regression.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 1_expert_image_reg_Point2_01 \
+  --max-steps 100  
 ```
 ```bash
 # 熟練操縦者で画像+エンコーダ
@@ -123,6 +130,13 @@ sudo ./peri_unified_predict_regression_torchscript \
   --config models/P1_algorithm_image_regression.yaml \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 2_algorithm_image_reg_Point1_01 \
+  --max-steps 100
+
+sudo ./peri_unified_predict_regression_torchscript \
+  --model models/P2_algorithm_image_regression.pt \
+  --config models/P2_algorithm_image_regression.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 2_algorithm_image_reg_Point2_01 \
   --max-steps 100
 ```
 
@@ -143,6 +157,13 @@ sudo ./peri_unified_predict_regression_torchscript \
   --config models/P1_command_image_regression.yaml \
   --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
   --experiment 3_command_image_reg_Point1_01 \
+  --max-steps 100
+
+sudo ./peri_unified_predict_regression_torchscript \
+  --model models/P2_command_image_regression.pt \
+  --config models/P2_command_image_regression.yaml \
+  --camera-yaml /home/ubuntu/yaml/camera_many.yaml \
+  --experiment 3_command_image_reg_Point2_01 \
   --max-steps 100
 ```
 
